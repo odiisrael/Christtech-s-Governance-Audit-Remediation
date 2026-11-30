@@ -1,0 +1,154 @@
+﻿Role Name,Name,Email,Category,Type
+Global Administrator,RCCG Carlisle Prayer Chapel,pastor@rccgcarlisle.org,Global,User
+Global Administrator,Oladiran Olafisoye,Oladiran.Olafisoye@christtech.co.uk,Global,User
+Global Administrator,Samuel Ejeh,Samuel.Ejeh@christtech.co.uk,Global,User
+Global Administrator,Samuel Afeni,Samuel.Afeni@rccgcarlisle.org,Global,User
+Global Administrator,Oladiran Olafisoye,Oladiran.Olafisoye@rccgcarlisle.org,Global,User
+User Administrator,Oladiran Olafisoye,Oladiran.Olafisoye@christtech.co.uk,Identity,User
+User Administrator,Samuel Oladosu,samuel.oladosu@christtech.co.uk,Identity,User
+User Administrator,John Taderi,john.taderi@christtech.co.uk,Identity,User
+User Administrator,Olayinka Gabriel,olayinka.gabriel@christtech.co.uk,Identity,User
+User Administrator,Ivie Omosaide,ivie.omosaide@christtech.co.uk,Identity,User
+User Administrator,Adebayo Omowumi,omowumi.adebayo@christtech.co.uk,Identity,User
+User Administrator,SG-ChristTech4-Team,,Identity,Group
+User Administrator,Christabel Afeni,Christabel.Afeni@rccgcarlisle.org,Identity,User
+User Administrator,Samuel Afeni,pastor@raphanations.com,Identity,User
+User Administrator,darlington chukwu,darlington.chukwu@christtech.co.uk,Identity,User
+User Administrator,tolulope taderi,tolulope.taderi@christtech.co.uk,Identity,User
+User Administrator,oluwadamilola kayode,oluwadamilola.kayode@christtech.co.uk,Identity,User
+User Administrator,chizaram nwigwe,chizaram.nwigwe@christtech.co.uk,Identity,User
+User Administrator,samuel adetunji,samuel.adetunji@christtech.co.uk,Identity,User
+User Administrator,ntiense udo,ntiense.udo@christtech.co.uk,Identity,User
+User Administrator,arinze nwigwe,arinze.nwigwe@christtech.co.uk,Identity,User
+User Administrator,adebola davies,adebola.davies@christtech.co.uk,Identity,User
+User Administrator,temitope taderi,temitope.taderi@christtech.co.uk,Identity,User
+User Administrator,martha ejeh,martha.ejeh@christtech.co.uk,Identity,User
+User Administrator,stephen ibeh,stephen.ibeh@christtech.co.uk,Identity,User
+User Administrator,loice mark,mark.loice@christtech.co.uk,Identity,User
+User Administrator,praise mark,praise.mark@christtech.co.uk,Identity,User
+User Administrator,david jonathan,david.jonathan@christtech.co.uk,Identity,User
+User Administrator,abiodun adelaja,abiodun.adelaja@christtech.co.uk,Identity,User
+User Administrator,ufuoma ogie,ufuoma.ogie@christtech.co.uk,Identity,User
+User Administrator,stanley ajiero,stanley.ajiero@christtech.co.uk,Identity,User
+User Administrator,david solomon,david.solomon@christtech.co.uk,Identity,User
+User Administrator,oluwafunke odukoya,oluwafunke.odukoya@christtech.co.uk,Identity,User
+User Administrator,omobamidele oladapo,omobamidele.oladapo@christtech.co.uk,Identity,User
+User Administrator,ayodele omoyemi,ayodele.omoyemi@christtech.co.uk,Identity,User
+User Administrator,gloria chidiebere,gloria.chidiebere@christtech.co.uk,Identity,User
+User Administrator,obo ikpeme,obo.ikpeme@christtech.co.uk,Identity,User
+User Administrator,adewale adewumi,adewale.adewumi@christtech.co.uk,Identity,User
+User Administrator,israel odi,israel.odi@christtech.co.uk,Identity,User
+User Administrator,esohe ajayi,esohe.ajayi@christtech.co.uk,Identity,User
+User Administrator,sikiru taofeek,sikiru.taofeek@christtech.co.uk,Identity,User
+User Administrator,gregory okoro,gregory.okoro@christtech.co.uk,Identity,User
+User Administrator,kehinde afolabi,kehinde.afolabi@christtech.co.uk,Identity,User
+User Administrator,yewande adewale,yewande.adewale@christtech.co.uk,Identity,User
+User Administrator,segun ajayi,segun.ajayi@christtech.co.uk,Identity,User
+User Administrator,folorunso olasunkanmi,folorunso.olasunkanmi@christtech.co.uk,Identity,User
+User Administrator,deborah adetoyese,deborah.adetoyese@christtech.co.uk,Identity,User
+Exchange Administrator,Oladiran Olafisoye,Oladiran.Olafisoye@christtech.co.uk,Collaboration,User
+Exchange Administrator,Olayinka Gabriel,olayinka.gabriel@christtech.co.uk,Collaboration,User
+Exchange Administrator,Adebayo Omowumi,omowumi.adebayo@christtech.co.uk,Collaboration,User
+Exchange Administrator,SG-ChristTech4-Team,,Collaboration,Group
+Exchange Administrator,Christabel Afeni,Christabel.Afeni@rccgcarlisle.org,Collaboration,User
+Exchange Administrator,darlington chukwu,darlington.chukwu@christtech.co.uk,Collaboration,User
+Exchange Administrator,tolulope taderi,tolulope.taderi@christtech.co.uk,Collaboration,User
+Exchange Administrator,oluwadamilola kayode,oluwadamilola.kayode@christtech.co.uk,Collaboration,User
+Exchange Administrator,chizaram nwigwe,chizaram.nwigwe@christtech.co.uk,Collaboration,User
+Exchange Administrator,samuel adetunji,samuel.adetunji@christtech.co.uk,Collaboration,User
+Exchange Administrator,ntiense udo,ntiense.udo@christtech.co.uk,Collaboration,User
+Exchange Administrator,arinze nwigwe,arinze.nwigwe@christtech.co.uk,Collaboration,User
+Exchange Administrator,adebola davies,adebola.davies@christtech.co.uk,Collaboration,User
+Exchange Administrator,temitope taderi,temitope.taderi@christtech.co.uk,Collaboration,User
+Exchange Administrator,martha ejeh,martha.ejeh@christtech.co.uk,Collaboration,User
+Exchange Administrator,stephen ibeh,stephen.ibeh@christtech.co.uk,Collaboration,User
+Exchange Administrator,loice mark,mark.loice@christtech.co.uk,Collaboration,User
+Exchange Administrator,praise mark,praise.mark@christtech.co.uk,Collaboration,User
+Exchange Administrator,david jonathan,david.jonathan@christtech.co.uk,Collaboration,User
+Exchange Administrator,abiodun adelaja,abiodun.adelaja@christtech.co.uk,Collaboration,User
+Exchange Administrator,ufuoma ogie,ufuoma.ogie@christtech.co.uk,Collaboration,User
+Exchange Administrator,stanley ajiero,stanley.ajiero@christtech.co.uk,Collaboration,User
+Exchange Administrator,david solomon,david.solomon@christtech.co.uk,Collaboration,User
+Exchange Administrator,oluwafunke odukoya,oluwafunke.odukoya@christtech.co.uk,Collaboration,User
+Exchange Administrator,omobamidele oladapo,omobamidele.oladapo@christtech.co.uk,Collaboration,User
+Exchange Administrator,ayodele omoyemi,ayodele.omoyemi@christtech.co.uk,Collaboration,User
+Exchange Administrator,gloria chidiebere,gloria.chidiebere@christtech.co.uk,Collaboration,User
+Exchange Administrator,obo ikpeme,obo.ikpeme@christtech.co.uk,Collaboration,User
+Exchange Administrator,adewale adewumi,adewale.adewumi@christtech.co.uk,Collaboration,User
+Exchange Administrator,israel odi,israel.odi@christtech.co.uk,Collaboration,User
+Exchange Administrator,esohe ajayi,esohe.ajayi@christtech.co.uk,Collaboration,User
+Exchange Administrator,sikiru taofeek,sikiru.taofeek@christtech.co.uk,Collaboration,User
+Exchange Administrator,gregory okoro,gregory.okoro@christtech.co.uk,Collaboration,User
+Exchange Administrator,kehinde afolabi,kehinde.afolabi@christtech.co.uk,Collaboration,User
+Exchange Administrator,yewande adewale,yewande.adewale@christtech.co.uk,Collaboration,User
+Exchange Administrator,segun ajayi,segun.ajayi@christtech.co.uk,Collaboration,User
+Exchange Administrator,folorunso olasunkanmi,folorunso.olasunkanmi@christtech.co.uk,Collaboration,User
+Exchange Administrator,deborah adetoyese,deborah.adetoyese@christtech.co.uk,Collaboration,User
+SharePoint Administrator,Oladiran Olafisoye,Oladiran.Olafisoye@christtech.co.uk,Collaboration,User
+SharePoint Administrator,John Taderi,john.taderi@christtech.co.uk,Collaboration,User
+SharePoint Administrator,Olayinka Gabriel,olayinka.gabriel@christtech.co.uk,Collaboration,User
+SharePoint Administrator,Adebayo Omowumi,omowumi.adebayo@christtech.co.uk,Collaboration,User
+SharePoint Administrator,Christabel Afeni,Christabel.Afeni@rccgcarlisle.org,Collaboration,User
+SharePoint Administrator,darlington chukwu,darlington.chukwu@christtech.co.uk,Collaboration,User
+SharePoint Administrator,chizaram nwigwe,chizaram.nwigwe@christtech.co.uk,Collaboration,User
+SharePoint Administrator,ntiense udo,ntiense.udo@christtech.co.uk,Collaboration,User
+SharePoint Administrator,arinze nwigwe,arinze.nwigwe@christtech.co.uk,Collaboration,User
+SharePoint Administrator,adebola davies,adebola.davies@christtech.co.uk,Collaboration,User
+SharePoint Administrator,martha ejeh,martha.ejeh@christtech.co.uk,Collaboration,User
+SharePoint Administrator,ufuoma ogie,ufuoma.ogie@christtech.co.uk,Collaboration,User
+SharePoint Administrator,david solomon,david.solomon@christtech.co.uk,Collaboration,User
+SharePoint Administrator,oluwafunke odukoya,oluwafunke.odukoya@christtech.co.uk,Collaboration,User
+SharePoint Administrator,ayodele omoyemi,ayodele.omoyemi@christtech.co.uk,Collaboration,User
+SharePoint Administrator,gloria chidiebere,gloria.chidiebere@christtech.co.uk,Collaboration,User
+SharePoint Administrator,obo ikpeme,obo.ikpeme@christtech.co.uk,Collaboration,User
+SharePoint Administrator,adewale adewumi,adewale.adewumi@christtech.co.uk,Collaboration,User
+SharePoint Administrator,israel odi,israel.odi@christtech.co.uk,Collaboration,User
+SharePoint Administrator,esohe ajayi,esohe.ajayi@christtech.co.uk,Collaboration,User
+SharePoint Administrator,kehinde afolabi,kehinde.afolabi@christtech.co.uk,Collaboration,User
+SharePoint Administrator,yewande adewale,yewande.adewale@christtech.co.uk,Collaboration,User
+SharePoint Administrator,segun ajayi,segun.ajayi@christtech.co.uk,Collaboration,User
+SharePoint Administrator,folorunso olasunkanmi,folorunso.olasunkanmi@christtech.co.uk,Collaboration,User
+SharePoint Administrator,kehinde afolabi,bamidele.afolabi@christtech.co.uk,Collaboration,User
+Compliance Administrator,Samuel Oladosu,samuel.oladosu@christtech.co.uk,Security & Compliance,User
+Compliance Administrator,Olayinka Gabriel,olayinka.gabriel@christtech.co.uk,Security & Compliance,User
+Compliance Administrator,Ivie Omosaide,ivie.omosaide@christtech.co.uk,Security & Compliance,User
+Application Administrator,Samuel Oladosu,samuel.oladosu@christtech.co.uk,Identity,User
+Security Administrator,Samuel Oladosu,samuel.oladosu@christtech.co.uk,Security & Compliance,User
+Security Administrator,Olayinka Gabriel,olayinka.gabriel@christtech.co.uk,Security & Compliance,User
+Security Administrator,Ivie Omosaide,ivie.omosaide@christtech.co.uk,Security & Compliance,User
+Security Administrator,SG-Christtech-Students,,Security & Compliance,Group
+Privileged Role Administrator,Olayinka Gabriel,olayinka.gabriel@christtech.co.uk,Identity,User
+Intune Administrator,Olayinka Gabriel,olayinka.gabriel@christtech.co.uk,Devices,User
+Intune Administrator,SG-ChristTech4-Team,,Devices,Group
+Conditional Access Administrator,Samuel Oladosu,samuel.oladosu@christtech.co.uk,Identity,User
+Conditional Access Administrator,SG-ChristTech4-Team,,Identity,Group
+Conditional Access Administrator,yewande adewale,yewande.adewale@christtech.co.uk,Identity,User
+Conditional Access Administrator,SG-Christtech-Students,,Identity,Group
+License Administrator,Olayinka Gabriel,olayinka.gabriel@christtech.co.uk,Identity,User
+License Administrator,darlington chukwu,darlington.chukwu@christtech.co.uk,Identity,User
+License Administrator,ufuoma ogie,ufuoma.ogie@christtech.co.uk,Identity,User
+License Administrator,segun ajayi,segun.ajayi@christtech.co.uk,Identity,User
+Authentication Administrator,Samuel Oladosu,samuel.oladosu@christtech.co.uk,Identity,User
+Authentication Administrator,SG-ChristTech4-Team,,Identity,Group
+Authentication Administrator,SG-Christtech-Students,,Identity,Group
+Teams Administrator,Oladiran Olafisoye,Oladiran.Olafisoye@christtech.co.uk,Collaboration,User
+Teams Administrator,John Taderi,john.taderi@christtech.co.uk,Collaboration,User
+Teams Administrator,Olayinka Gabriel,olayinka.gabriel@christtech.co.uk,Collaboration,User
+Teams Administrator,SG-ChristTech4-Team,,Collaboration,Group
+Teams Administrator,Christabel Afeni,Christabel.Afeni@rccgcarlisle.org,Collaboration,User
+Teams Administrator,darlington chukwu,darlington.chukwu@christtech.co.uk,Collaboration,User
+Teams Administrator,martha ejeh,martha.ejeh@christtech.co.uk,Collaboration,User
+Teams Administrator,ufuoma ogie,ufuoma.ogie@christtech.co.uk,Collaboration,User
+Teams Administrator,gloria chidiebere,gloria.chidiebere@christtech.co.uk,Collaboration,User
+Teams Administrator,kehinde afolabi,kehinde.afolabi@christtech.co.uk,Collaboration,User
+Teams Administrator,yewande adewale,yewande.adewale@christtech.co.uk,Collaboration,User
+Teams Administrator,segun ajayi,segun.ajayi@christtech.co.uk,Collaboration,User
+Teams Administrator,SG-Christtech-Students,,Collaboration,Group
+Password Administrator,Olayinka Gabriel,olayinka.gabriel@christtech.co.uk,Identity,User
+Groups Administrator,John Taderi,john.taderi@christtech.co.uk,Collaboration,User
+Groups Administrator,Olayinka Gabriel,olayinka.gabriel@christtech.co.uk,Collaboration,User
+Groups Administrator,SG-ChristTech4-Team,,Collaboration,Group
+Power Platform Administrator,Oladiran Olafisoye,Oladiran.Olafisoye@christtech.co.uk,Collaboration,User
+Power Platform Administrator,Olayinka Gabriel,olayinka.gabriel@christtech.co.uk,Collaboration,User
+Attack Simulation Administrator,Olayinka Gabriel,olayinka.gabriel@christtech.co.uk,Security & Compliance,User
+Windows 365 Administrator,Olayinka Gabriel,olayinka.gabriel@christtech.co.uk,Devices,User
