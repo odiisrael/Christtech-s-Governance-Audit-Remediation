@@ -38,28 +38,29 @@ documentation; it is not a live administration guide.
                           PIM-eligible            remained
                           assignments             
   -----------------------------------------------------------------------
-  flowchart TD
+ ```mermaid
+flowchart TD
     A["Phase 1: Discovery"] --> B["Phase 2: Remediation Planning"]
     B --> C["Phase 3: Execution"]
 
     C --> D["Microsoft Teams"]
-    C --> E["Inactive Users & Mailboxes"]
+    C --> E["Inactive Users and Mailboxes"]
     C --> F["Guest Access"]
     C --> G["Privileged Access (PIM)"]
 
     D --> H["4 Archived, 5 Deleted, 3 Retained"]
     E --> I["17 Completed, 1 Outstanding"]
     F --> J["4 Guest Accounts Removed"]
-    G --> K["PIM Not Completed<br/>5 Standing Admins Remain"]
+    G --> K["PIM Not Completed; 5 Standing Admins Remain"]
 
-    H --> L["Verification & Evidence Review"]
+    H --> L["Verification and Evidence Review"]
     I --> L
     J --> L
     K --> L
 
-    L --> M["Outstanding Actions & Recommendations"]
+    L --> M["Outstanding Actions and Recommendations"]
     M --> N["Future Governance Improvements"]
-
+```
 ## Key results
 
 -   Active Teams reduced from 12 to 3, with 4 archived and 5 deleted.
